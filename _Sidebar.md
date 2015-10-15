@@ -1,5 +1,8 @@
+* [Home]
+* Installation Instructions
+* How to launch a Monitor
 * Monitors:
-  * Timeseries
+  * [Timeseries](https://github.com/mikelovskij/dataviewer/wiki/timeseries)
   * Spectrum
   * Spectrogram
   * BNSrange
