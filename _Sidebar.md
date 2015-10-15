@@ -1,4 +1,4 @@
-* [Home]
+* [Home](https://github.com/mikelovskij/dataviewer/wiki)
 * Installation Instructions
 * How to launch a Monitor
 * Monitors:
