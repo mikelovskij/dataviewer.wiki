@@ -5,8 +5,8 @@ As for all the other monitors, multiple channels can be requested and they can b
 
 Please read [basic monitors usage] in order to find informations on how to launch this monitor. 
 
-
-
+ ***
+The following is a template of configuration file that can be used to launch a timeseries monitor:
 ``` ini
 ###########################################################################
 # GENERAL SETUP
